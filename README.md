@@ -4,6 +4,8 @@ An interactive Arctic sea-ice simulator. The physics runs on the GPU with **WebG
 
 You can change the climate, then paint heat, cold or new ice onto the pack and spawn storms. The map, the stats and the seasonal-cycle chart show how the ice responds.
 
+**Live demo:** https://imlyq123-ux.github.io/arctic-ice/ (needs a WebGPU browser)
+
 ## Run it
 
 It's a static site with no build step. ES modules and WebGPU need it served over `http://localhost` (or https), not opened as a `file://`.
